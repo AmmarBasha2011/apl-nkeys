@@ -3,7 +3,7 @@
  "package": "nkeys",
  "version": "1.0.0",
  "title": "مكتبة nkeys للغة APL",
- "description": "مكتبة nkeys للغة APL. كلمات عربية للغة APL تلف حزمة nkeys.",
+ "description": "مفاتيح توقيع Ed25519 لنظام NATS بأسماء عربية: الترميز والتحقق من البادئات.",
  "entry": "nkeys_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
